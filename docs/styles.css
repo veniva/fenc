@@ -80,7 +80,7 @@ h1 em { font-family: Georgia, serif; font-weight: 400; }
 .store-link strong { font-size: 20px; font-weight: 600; }
 .store-arrow { margin-left: 16px; color: var(--accent); font-size: 20px; }
 .facts {
-  display: grid; grid-template-columns: repeat(3, 1fr); padding-block: 26px; border-block: 1px solid var(--line);
+  display: grid; grid-template-columns: repeat(4, 1fr); padding-block: 26px; border-block: 1px solid var(--line);
 }
 .facts p { display: flex; flex-direction: column; padding-left: 32px; border-left: 1px solid var(--line); }
 .facts p:first-child { padding-left: 0; border-left: 0; }
