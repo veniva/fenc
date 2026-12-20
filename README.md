@@ -18,23 +18,3 @@ This snap uses strict confinement. It has access to regular files in the user's 
 ```bash
 sudo snap connect file-encrypter:removable-media
 ```
-
-## Flatpak
-
-### Select external storage
-
-Flatpak users can grant the app access to an external drive with a `flatpak override` command, for example:
-
-```bash
-flatpak override --user \
-  --filesystem="/media/mate/MY_DRIVE" \
-  io.github.veniva.fenc
-```
-
-### More tweaks
-
-Home folder access can also be obtained by the user instead of requesting it in the manifest:
-
-```bash
-flatpak override --user --filesystem=home io.github.veniva.fenc
-```
